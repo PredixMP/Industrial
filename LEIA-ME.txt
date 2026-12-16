@@ -1,9 +1,43 @@
-PREDIX SITE V6 — INTELLIGENCE
-Atualizações:
-- Menu mobile corrigido: fundo escuro, opções brancas e contraste adequado.
-- Dashboard da seção IA Intelligence redesenhado.
-- Menu lateral demonstrativo: Visão geral, Backlog, Paradas, Indicadores, Assistente IA e Importar dados SAP.
-- Assistente IA com chamada para geração da programação semanal.
-- KPIs: Total de ordens, Ordem mais antiga, Centros de trabalho e Plano executável.
-- Cronograma semanal em formato Gantt com centros de trabalho, ativos, atividades, legenda e resumo de recursos.
-- Mantida a identidade visual e logo da V5 anterior.
+PREDIX SITE V7 — PORTAL DO CLIENTE (DEMONSTRAÇÃO)
+
+1. Extraia o ZIP. Envie o CONTEÚDO da pasta extraída (index.html,
+   styles.css, script.js, assets, area-cliente e .nojekyll) para a
+   raiz publicada do repositório do site no GitHub Pages.
+   Mantenha os diretórios e a capitalização dos nomes dos arquivos.
+2. Em Settings > Pages, mantenha o mesmo branch e diretório de
+   publicação já utilizados pelo site. Aguarde o deploy.
+3. Abra o site e clique em Área do Cliente.
+   Usuário: manutencaoJJ
+   Senha: manut123
+4. A sessão usa sessionStorage e permanece no mesmo contexto de
+   navegação, até fechar a aba ou clicar em Sair da Área do Cliente.
+
+TESTE LOCAL:
+Na pasta extraída, execute python -m http.server 8000 e acesse
+http://localhost:8000/ no navegador. Não abra o HTML via file://.
+
+ATENÇÃO — NÃO É UM PORTAL SEGURO
+Esta é uma tela de login exclusivamente demonstrativa. As credenciais
+e o arquivo data.js estão no código público. Qualquer visitante pode
+baixar diretamente os arquivos, independentemente do login.
+As imagens e dados reais da JJ Thomazi estão incluídos conforme os
+arquivos enviados. Publique apenas com autorização do cliente ou
+substitua por dados fictícios. A planilha Excel original não foi
+incluída no pacote público, pois não é necessária ao dashboard.
+Para produção, use autenticação no servidor e dados privados.
+
+ATUALIZAÇÕES
+Substitua area-cliente/jj-thomazi/data.js por uma nova versão gerada
+a partir da planilha Excel. O dashboard não salva alterações no Excel.
+Os demais arquivos do dashboard original foram mantidos, exceto
+ajustes de integração no index.html e eventuais correções documentadas.
+
+TESTES E OBSERVAÇÕES
+Validação de sintaxe JavaScript, login incorreto e correto, sessão,
+redirecionamento, logout, renderização lógica das oito seções e
+referências a recursos locais realizada. Teste visual em navegador
+completo não foi possível neste ambiente.
+O LEIA-ME fornecido com o Dashboard v4.2 menciona um quadro de
+impressão de OS na Central de Relatórios; essa função específica
+não foi encontrada no HTML/JS recebido. A integração não altera
+as funções originais de relatórios.

@@ -1,0 +1,22 @@
+:root{color-scheme:dark;--green:#61d83d;--muted:#afc3d2;--white:#f4f8fb;--navy:#04182c}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:radial-gradient(ellipse at 18% 45%,#0c3b50 0%,transparent 50%),linear-gradient(120deg,#031529,#061e36);color:var(--white);min-height:100vh;display:flex;flex-direction:column}
+.portal-header{padding:20px clamp(20px,6vw,96px);display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid #ffffff18;background:#031529b3}
+.brand img{width:155px;height:68px;object-fit:contain;display:block}
+a{color:inherit;text-decoration:none}.back{font-size:14px;color:var(--muted)}.back:hover{color:var(--green)}
+main{display:grid;grid-template-columns:1.1fr 0.9fr;gap:clamp(28px,7vw,110px);align-items:center;width:min(1120px,100%);margin:auto;padding:65px 26px}
+.eyebrow{letter-spacing:.18em;font-size:12px;font-weight:750;color:var(--green)}
+h1{font-size:clamp(30px,4vw,53px);letter-spacing:-.035em;line-height:1.12;margin:16px 0 24px}h1 em{font-style:normal;color:var(--green)}
+.intro>p:not(.eyebrow){max-width:520px;color:var(--muted);font-size:17px;line-height:1.65}
+.services{display:grid;gap:15px;margin-top:30px;color:#d9e7f1;font-size:14px}.services span:before{content:"✓";color:var(--green);margin-right:12px;font-weight:700}
+.login{background:#0b263d;border:1px solid #315167;border-radius:16px;box-shadow:0 18px 64px #0005;padding:clamp(23px,4vw,40px)}
+h2{font-size:26px;letter-spacing:-.025em;margin:0 0 8px}.login>p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 25px}
+form{display:grid;gap:10px}label{font-size:13px;font-weight:650;margin-top:6px}
+input{width:100%;min-width:0;font:inherit;color:var(--white);background:#061a2d;border:1px solid #3c576e;border-radius:8px;padding:14px 13px;outline:none}
+input:focus{border-color:var(--green);box-shadow:0 0 0 3px #61d83d22}
+input::placeholder{color:#8ba3b5}.password-wrap{position:relative}.password-wrap input{padding-right:78px}.password-wrap button{position:absolute;right:5px;top:5px;height:39px;background:transparent;border:0;color:#b5c9d7;font-size:12px;cursor:pointer}
+.submit{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:15px 17px;background:var(--green);color:#092337;font:inherit;font-weight:750;border:0;border-radius:8px;cursor:pointer}.submit:hover{background:#80eb61}.submit:focus-visible,.back:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.error{background:#532832;color:#ffbfc4;border:1px solid #b96269;padding:10px;border-radius:6px;font-size:13px;margin:4px 0}.error[hidden]{display:none}
+.login .notice{font-size:11px;border-top:1px solid #ffffff18;margin:24px 0 0;padding-top:15px}
+footer{padding:20px;text-align:center;color:#9eb4c6;font-size:12px;border-top:1px solid #ffffff18}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:26px;padding:35px 20px 45px}.intro h1{font-size:35px}.services{display:none}.intro>p:not(.eyebrow){font-size:15px}.brand img{width:120px;height:54px}.back{font-size:12px}}
