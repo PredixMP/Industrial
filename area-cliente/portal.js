@@ -1,7 +1,6 @@
 (() => {
-  const target = 'jj-thomazi/index.html';
   if (PredixDemoAuth.active()) {
-    location.replace(target);
+    location.replace(PredixDemoAuth.target());
     return;
   }
   const form = document.getElementById('loginForm');
@@ -19,7 +18,7 @@
     error.hidden = true;
     try {
       if (PredixDemoAuth.login(document.getElementById('username').value,password.value)) {
-        location.replace(target);
+        location.replace(PredixDemoAuth.target());
       } else {
         error.textContent = 'Usuário ou senha incorretos.';
         error.hidden = false;
